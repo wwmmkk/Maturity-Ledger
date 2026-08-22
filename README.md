@@ -1,6 +1,6 @@
 # Privacy Policy for Maturity Ledger
 
-**Last Updated: July 30, 2026**
+**Last Updated: August 21, 2026**
 
 This Privacy Policy explains how Maturity Ledger (the “App”) handles information when you use the App.
 
@@ -57,6 +57,8 @@ Authentication is performed by the operating system. The App does not access or 
 ## 7. Notifications
 
 If you grant notification permission, the App may schedule local notifications on your device for maturity dates or other reminders you configure.
+
+If you choose Add to System Calendar and grant write-only Calendar access, the App adds a separate all-day maturity event to your default Calendar for each future reminder time you selected. The selected events are submitted together in one batch. Later edits in the App do not automatically update or remove those Calendar events. The App does not request permission to read your calendars. Calendar storage and synchronization are handled by the Calendar account associated with your default Calendar.
 
 The developer does not use these notifications for advertising and does not receive the content of your reminders. You can change notification permission at any time in iOS Settings.
 
